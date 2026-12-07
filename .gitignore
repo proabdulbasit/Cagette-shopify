@@ -27,7 +27,6 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # local env files
-.env*
 !.env.example
 
 # vercel
@@ -41,3 +40,4 @@ pnpm-lock.yaml
 branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
+config.bat
